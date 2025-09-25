@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local env & logs
+.env
+logs/
+*.log
+
+# OS
+.DS_Store
